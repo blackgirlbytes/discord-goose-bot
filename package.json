@@ -1,0 +1,18 @@
+{
+  "name": "discord-goose-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that provides a chat interface to Goose",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["discord", "goose", "ai", "bot"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  }
+}
